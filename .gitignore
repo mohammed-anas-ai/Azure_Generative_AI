@@ -1,0 +1,14 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+.azureai/
+env/
+azureai/
+
+# Ignore dotenv secrets
+.env
+
+# Ignore other system files
+.DS_Store
